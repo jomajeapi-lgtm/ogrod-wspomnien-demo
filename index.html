@@ -24,13 +24,17 @@
       }
     </style>
   <meta name="theme-color" content="#26213A">
-<link rel="icon" href="favicon.ico"/></head>
+<link rel="icon" href="/favicon.ico"/><link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="pwa/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<script>if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js'));</script>
+</head>
 
   <body>
     <!-- Use static rendering with Expo Router to support running without JavaScript. -->
     <noscript> You need to enable JavaScript to run this app. </noscript>
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
-  <script src="_expo/static/js/web/index-ae9154bddb3e8374816c8fad6c6e65b8.js" defer></script>
+  <script src="_expo/static/js/web/index-757a11f52285dab5cbff24d71ed205d0.js" defer></script>
 </body>
 </html>
